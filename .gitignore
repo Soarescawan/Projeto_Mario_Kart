@@ -1,0 +1,23 @@
+# Artefatos de compilacao
+*.o
+*.out
+*.exe
+*.codex
+*.agents
+mario_kart
+
+# Arquivos temporarios
+*.tmp
+*.log
+*~
+
+# Pastas de build
+build/
+dist/
+
+# Configuracoes locais do editor
+.vscode/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
